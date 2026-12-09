@@ -112,24 +112,6 @@ document.addEventListener("DOMContentLoaded", function () {
   });
 });
 </script>
-<div class="header grid-toggle">
-  <h1>Biology Research Fair 2026</h1>
-  <p>Arizona State University, Novemver 2026</p>
-  <p>Click the buttons to change the grid view.</p>
-  <button class="btn" data-cols="1">1</button>
-  <button class="btn active" data-cols="2">2</button>
-  <button class="btn" data-cols="4">4</button>
-  </div>
-  <div class="column1">
-<img src="pictures/outreach/1.jpg" style="width:100%">
-<img src="pictures/outreach/2.jpg" style="width:100%">
-<img src="pictures/outreach/3.jpg" style="width:100%">
-  </div>
-  <div class="column1">
-<img src="pictures/outreach/4.jpg" style="width:100%">
-  </div>
-</div>
-<br/>
 
 <div class="header grid-toggle">
   <h1>Chiricahuas Field Work</h1>
