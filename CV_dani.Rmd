@@ -289,6 +289,9 @@ __Blumstein DM__, Mays D, Scribner KT (2017) Spatial genetic structure and recru
 <img src="pictures/IMG-20261121-WA0124.jpg" style="float:left; width: 100%; margin-right: 1%; margin-bottom: 0.5em;">
 <img src="pictures/outreach/1.jpg" style="float:left; width: 100%; margin-right: 1%; margin-bottom: 0.5em;">
 <img src="pictures/IMG-20261121-WA0096.jpg" style="float:left; width: 100%; margin-right: 1%; margin-bottom: 0.5em;">
+<img src="pictures/IMG_9199.HEIC" style="float:left; width: 100%; margin-right: 1%; margin-bottom: 0.5em;">
+<img src="pictures/PXL_20240603_164457794.jpg" style="float:left; width: 100%; margin-right: 1%; margin-bottom: 0.5em;">
+<img src="pictures/PXL_20240614_235431534.jpg" style="float:left; width: 100%; margin-right: 1%; margin-bottom: 0.5em;">
 <img src="pictures/CactusMouse-7.jpg" style="float:left; width: 100%; margin-right: 1%; margin-bottom: 0.5em;">
 <img src="pictures/CactusMouse-9.jpg" style="float:left; width: 100%; margin-right: 1%; margin-bottom: 0.5em;">
 <img src="pictures/CactusMouse-13.jpg" style="float:left; width: 100%; margin-right: 1%; margin-bottom: 0.5em;">
@@ -296,6 +299,10 @@ __Blumstein DM__, Mays D, Scribner KT (2017) Spatial genetic structure and recru
 <img src="pictures/IMG_20191218_132617.jpg" style="float:left; width: 100%; margin-right: 1%; margin-bottom: 0.5em;">
 <img src="pictures/IMG_20200116_105811.jpg" style="float:left; width: 100%; margin-right: 1%; margin-bottom: 0.5em;">
 <img src="pictures/DXi1nTyX0AEy0Z6.jpg" style="float:left; width: 100%; margin-right: 1%; margin-bottom: 0.5em;">
+<img src="pictures/654334576_10240825695716860_5645739373874135129_n.jpg" style="float:left; width: 100%; margin-right: 1%; margin-bottom: 0.5em;">
+<img src="pictures/654970693_10240825697436903_1351517933524551471_n.jpg" style="float:left; width: 100%; margin-right: 1%; margin-bottom: 0.5em;">
+<img src="pictures/656000099_10240825698676934_2863387082214393365_n.jpg" style="float:left; width: 100%; margin-right: 1%; margin-bottom: 0.5em;">
+<img src="pictures/656026026_10240825695436853_6305132197906666108_n.jpg" style="float:left; width: 100%; margin-right: 1%; margin-bottom: 0.5em;">
 <img src="pictures/DTDF2JzXUAAzjTd.jpg" style="float:left; width: 100%; margin-right: 1%; margin-bottom: 0.5em;">
 <img src="pictures/IAGLR_presentation.jpg" style="float:left; width: 100%; margin-right: 1%; margin-bottom: 0.5em;">
 <img src="pictures/649576456_10240606513037430_5966938056271905237_n.jpg" style="float:left; width: 100%; margin-right: 1%; margin-bottom: 0.5em;">
