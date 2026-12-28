@@ -281,8 +281,26 @@ __Blumstein DM__, Mays D, Scribner KT (2017) Spatial genetic structure and recru
 </div>
 <div class="col-xs-12 col-sm-3">
 <br/>
-<img src="pictures/peer_experimentalSchematic.jpg" style="float:left; width: 100%; margin-right: 1%; margin-bottom: 0.5em;">
+<img src="pictures/IMG-20261121-WA0115.jpg" style="float:left; width: 100%; margin-right: 1%; margin-bottom: 0.5em;">
+<img src="pictures/PXL_20260523_163507976.jpg" style="float:left; width: 100%; margin-right: 1%; margin-bottom: 0.5em;">
+<img src="pictures/PXL_20261111_163359764.jpg" style="float:left; width: 100%; margin-right: 1%; margin-bottom: 0.5em;">
+<img src="pictures/PXL_20261121_183113678.jpg" style="float:left; width: 100%; margin-right: 1%; margin-bottom: 0.5em;">
+<img src="pictures/smouse.jpg" style="float:left; width: 100%; margin-right: 1%; margin-bottom: 0.5em;">
+<img src="pictures/IMG-20261121-WA0124.jpg" style="float:left; width: 100%; margin-right: 1%; margin-bottom: 0.5em;">
+<img src="pictures/outreach/1.jpg" style="float:left; width: 100%; margin-right: 1%; margin-bottom: 0.5em;">
+<img src="pictures/IMG-20261121-WA0096.jpg" style="float:left; width: 100%; margin-right: 1%; margin-bottom: 0.5em;">
+<img src="pictures/CactusMouse-7.jpg" style="float:left; width: 100%; margin-right: 1%; margin-bottom: 0.5em;">
+<img src="pictures/CactusMouse-9.jpg" style="float:left; width: 100%; margin-right: 1%; margin-bottom: 0.5em;">
+<img src="pictures/CactusMouse-13.jpg" style="float:left; width: 100%; margin-right: 1%; margin-bottom: 0.5em;">
+<img src="pictures/CactusMouse-15.jpg" style="float:left; width: 100%; margin-right: 1%; margin-bottom: 0.5em;">
+<img src="pictures/IMG_20191218_132617.jpg" style="float:left; width: 100%; margin-right: 1%; margin-bottom: 0.5em;">
 <img src="pictures/IMG_20200116_105811.jpg" style="float:left; width: 100%; margin-right: 1%; margin-bottom: 0.5em;">
-<img src="pictures/female_map.jpg" style="float:left; width: 100%; margin-right: 1%; margin-bottom: 0.5em;">
-<img src="pictures/circle_plot_color_v4.jpg" style="float:left; width: 100%; margin-right: 1%; margin-bottom: 0.5em;">
 <img src="pictures/DXi1nTyX0AEy0Z6.jpg" style="float:left; width: 100%; margin-right: 1%; margin-bottom: 0.5em;">
+<img src="pictures/DTDF2JzXUAAzjTd.jpg" style="float:left; width: 100%; margin-right: 1%; margin-bottom: 0.5em;">
+<img src="pictures/IAGLR_presentation.jpg" style="float:left; width: 100%; margin-right: 1%; margin-bottom: 0.5em;">
+<img src="pictures/649576456_10240606513037430_5966938056271905237_n.jpg" style="float:left; width: 100%; margin-right: 1%; margin-bottom: 0.5em;">
+<img src="pictures/650212899_10240606513357438_7876353627386930132_n.jpg" style="float:left; width: 100%; margin-right: 1%; margin-bottom: 0.5em;">
+<img src="pictures/650343114_10240606514477466_4539066001712420799_n.jpg" style="float:left; width: 100%; margin-right: 1%; margin-bottom: 0.5em;">
+<img src="pictures/651040705_10240606500597119_1433093253669068439_n.jpg" style="float:left; width: 100%; margin-right: 1%; margin-bottom: 0.5em;">
+<img src="pictures/650767315_10240606513517442_5388004617633940638_n.jpg" style="float:left; width: 100%; margin-right: 1%; margin-bottom: 0.5em;">
+<img src="pictures/651164841_10240615323017674_4374968122611552647_n.jpg" style="float:left; width: 100%; margin-right: 1%; margin-bottom: 0.5em;">
