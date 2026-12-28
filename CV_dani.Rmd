@@ -289,7 +289,8 @@ __Blumstein DM__, Mays D, Scribner KT (2017) Spatial genetic structure and recru
 <img src="pictures/IMG-20261121-WA0124.jpg" style="float:left; width: 100%; margin-right: 1%; margin-bottom: 0.5em;">
 <img src="pictures/outreach/1.jpg" style="float:left; width: 100%; margin-right: 1%; margin-bottom: 0.5em;">
 <img src="pictures/IMG-20261121-WA0096.jpg" style="float:left; width: 100%; margin-right: 1%; margin-bottom: 0.5em;">
-<img src="pictures/IMG_9199.HEIC" style="float:left; width: 100%; margin-right: 1%; margin-bottom: 0.5em;">
+<img src="pictures/IMG_9199.jpg
+" style="float:left; width: 100%; margin-right: 1%; margin-bottom: 0.5em;">
 <img src="pictures/PXL_20240603_164457794.jpg" style="float:left; width: 100%; margin-right: 1%; margin-bottom: 0.5em;">
 <img src="pictures/PXL_20240614_235431534.jpg" style="float:left; width: 100%; margin-right: 1%; margin-bottom: 0.5em;">
 <img src="pictures/CactusMouse-7.jpg" style="float:left; width: 100%; margin-right: 1%; margin-bottom: 0.5em;">
